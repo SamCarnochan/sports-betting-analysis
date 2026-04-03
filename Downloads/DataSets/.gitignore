@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+
+# Model binaries (too large for GitHub — regenerate with model_training.py)
+Model Outputs/*.pkl
+
+# OS
+.DS_Store
+Thumbs.db

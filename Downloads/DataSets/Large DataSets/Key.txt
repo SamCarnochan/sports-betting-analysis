@@ -1,0 +1,22 @@
+Match Metadata:
+Div: Division identifier (E0 or E1). This is critical when merging files to distinguish between the leagues.
+Date / Time: Match timestamp. Essential for time-series analysis and accounting for fixture congestion.
+HomeTeam / AwayTeam: Standardized team names. Note that this source uses specific abbreviations (e.g., "Man United", "Nott'm Forest") which may require normalization when joining with other datasets.
+
+Performance Metrics (The "Meso" Layer):
+FTHG / FTAG: Full-Time Goals.
+HTHG / HTAG: Half-Time Goals.
+HS / AS: Total Shots.
+HST / AST: Shots on Target.
+HC / AC: Corners Conceded.
+HF / AF: Fouls Committed.
+HY / AY / HR / AR: Disciplinary cards (Yellow/Red).
+
+Market Data (The Probabilistic Layer):
+B365H / B365D / B365A: Bet365 fixed odds.
+AvgH / AvgD / AvgA: Market average odds.
+PSCH / PSCD / PSCA: Pinnacle Sports Closing Odds.
+
+
+
+DATASETS SOURCE ---- https://www.football-data.co.uk/englandm.php

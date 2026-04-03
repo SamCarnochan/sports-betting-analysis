@@ -1,0 +1,82 @@
+=================================================================
+DATA SIEVE REPORT
+Samuel Carnochan | UFCFXK-30-3
+=================================================================
+
+Target     : 2024-25 Premier League prediction
+Promoted   : ['Ipswich', 'Leicester', 'Southampton']
+Cols kept  : 31 + Season tag = 32 per file
+
+─────────────────────────────────────────────────────────────────
+OVERALL SUMMARY
+─────────────────────────────────────────────────────────────────
+  Total raw rows         : 3176
+  Total rows after sieve : 1652
+  Rows removed           : 1524
+  Columns (raw)          : 106
+  Columns (sieved)       : 32
+  Column reduction       : 106 -> 32 (70% reduction)
+
+─────────────────────────────────────────────────────────────────
+FILE BREAKDOWN
+─────────────────────────────────────────────────────────────────
+
+  Key        Season    Div       Raw    Kept   Output
+  ------------------------------------------------------------
+  PL_2122    2021-22   E0        380     380   PremierLeague-2122-sieved.csv
+                                       All matches kept (Premier League)
+  PL_2223    2022-23   E0        380     380   PremierLeague-2223-sieved.csv
+                                       All matches kept (Premier League)
+  PL_2324    2023-24   E0        380     380   PremierLeague-2324-sieved.csv
+                                       All matches kept (Premier League)
+  PL_2425    2024-25   E0        380     380   PremierLeague-2425-sieved.csv
+                                       All matches kept (Premier League)
+  CH_2122    2021-22   E1        552       0   Championship-2122-sieved.csv
+                                       No promoted teams present in this season (Leicester/Southampton were in PL; Ipswich were in League One)
+  CH_2223    2022-23   E1        552       0   Championship-2223-sieved.csv
+                                       No promoted teams present in this season (Leicester/Southampton were in PL; Ipswich were in League One)
+  CH_2324    2023-24   E1        552     132   Championship-2324-sieved.csv
+                                       Kept matches involving: ['Ipswich', 'Leicester', 'Southampton']
+
+─────────────────────────────────────────────────────────────────
+COLUMNS KEPT IN EVERY SIEVED FILE
+─────────────────────────────────────────────────────────────────
+  Season
+  Div
+  Date
+  HomeTeam
+  AwayTeam
+  FTHG
+  FTAG
+  FTR
+  HTHG
+  HTAG
+  HTR
+  HS
+  AS
+  HST
+  AST
+  HC
+  AC
+  HF
+  AF
+  HY
+  AY
+  HR
+  AR
+  B365H
+  B365D
+  B365A
+  AvgH
+  AvgD
+  AvgA
+  MaxH
+  MaxD
+  MaxA
+
+─────────────────────────────────────────────────────────────────
+NEXT STEP
+─────────────────────────────────────────────────────────────────
+  Update SOURCE_FILES in data_pipeline.py to point at
+  'Sieved Data' instead of 'Large DataSets', then re-run
+  data_pipeline.py to rebuild the feature dataset.

@@ -1,0 +1,91 @@
+============================================================
+DATA PIPELINE REPORT
+Samuel Carnochan | UFCFXK-30-3
+============================================================
+
+Total matches in dataset : 1272
+Date range               : 2021-08-13 -> 2024-05-19
+Unique teams             : 44
+Feature columns          : 26
+
+----------------------------------------
+BREAKDOWN BY DIVISION & SEASON
+----------------------------------------
+  E0 | 2021-22 : 380 matches
+  E0 | 2022-23 : 380 matches
+  E0 | 2023-24 : 380 matches
+  E1 | 2023-24 : 132 matches
+
+----------------------------------------
+RESULT DISTRIBUTION (all matches)
+----------------------------------------
+  H :   585  (46.0%)
+  A :   407  (32.0%)
+  D :   280  (22.0%)
+
+----------------------------------------
+MISSING VALUES (feature columns)
+----------------------------------------
+  (none listed = zero missing)
+
+----------------------------------------
+TOP 20 ELO RATINGS (final)
+----------------------------------------
+   1. Man City                  1824.1
+   2. Arsenal                   1777.6
+   3. Liverpool                 1714.2
+   4. Chelsea                   1619.3
+   5. Ipswich                   1618.9
+   6. Aston Villa               1605.8
+   7. Man Utd                   1596.4
+   8. Newcastle                 1592.0
+   9. Tottenham                 1578.7
+  10. Leicester                 1559.1
+  11. Crystal Palace            1546.7
+  12. Middlesbrough             1542.7
+  13. Southampton               1536.2
+  14. Hull                      1508.4
+  15. Everton                   1507.6
+  16. Fulham                    1502.0
+  17. West Ham                  1500.4
+  18. Brighton                  1499.2
+  19. Bristol City              1489.0
+  20. Bournemouth               1488.8
+
+----------------------------------------
+AVERAGE GOALS PER GAME BY SEASON
+----------------------------------------
+  E0 | 2021-22 : 2.82 goals/game
+  E0 | 2022-23 : 2.85 goals/game
+  E0 | 2023-24 : 3.28 goals/game
+  E1 | 2023-24 : 3.10 goals/game
+
+----------------------------------------
+FEATURE COLUMN LIST
+----------------------------------------
+   1. home_elo_pre
+   2. away_elo_pre
+   3. elo_diff
+   4. h_form_ppg
+   5. a_form_ppg
+   6. form_ppg_diff
+   7. h_form_gscored
+   8. a_form_gscored
+   9. form_gscored_diff
+  10. h_form_gconceded
+  11. a_form_gconceded
+  12. form_gconceded_diff
+  13. h_form_sot
+  14. a_form_sot
+  15. form_sot_diff
+  16. h_form_streak
+  17. a_form_streak
+  18. home_season_ppg
+  19. away_season_ppg
+  20. home_away_ppg_diff
+  21. home_team_enc
+  22. away_team_enc
+  23. div_enc
+  24. implied_H
+  25. implied_D
+  26. implied_A
